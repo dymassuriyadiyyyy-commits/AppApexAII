@@ -1,0 +1,6 @@
+node_modules/
+android/
+*adminsdk*.json
+google-services.json
+*.jks
+*.keystore

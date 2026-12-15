@@ -1,0 +1,7 @@
+{
+  "appId": "com.apexai.app",
+  "appName": "Apex AI",
+  "webDir": "www",
+  "backgroundColor": "#07090f",
+  "android": { "allowMixedContent": false }
+}
